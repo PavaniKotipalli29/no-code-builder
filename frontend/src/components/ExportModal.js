@@ -1,47 +1,4 @@
-// import React from "react";
-// import { generateExportHTML, generateCSS } from "../utils/exportGenerator";
 
-// export default function ExportModal({ show, onClose, components }) {
-//   if (!show) return null;
-//   const html = generateExportHTML(components);
-//   const css = generateCSS();
-
-//   const copyToClipboard = (text) => {
-//     navigator.clipboard.writeText(text);
-//     alert("Copied to clipboard");
-//   };
-
-//   const downloadFile = () => {
-//     const blob = new Blob([html], { type: "text/html" });
-//     const url = URL.createObjectURL(blob);
-//     const a = document.createElement("a");
-//     a.href = url;
-//     a.download = "website.html";
-//     a.click();
-//   };
-
-//   return (
-//     <div className="modal">
-//       <div className="modal-box">
-//         <h2>Export Code</h2>
-
-//         <h4>HTML</h4>
-//         <textarea readOnly value={html} />
-//         <div className="modal-actions">
-//           <button onClick={() => copyToClipboard(html)}>📋 Copy HTML</button>
-//           <button onClick={downloadFile}>⬇ Download HTML</button>
-//         </div>
-
-//         <h4>CSS</h4>
-//         <textarea readOnly value={css} />
-//         <div className="modal-actions">
-//           <button onClick={() => copyToClipboard(css)}>🎨 Copy CSS</button>
-//           <button onClick={onClose}>Close</button>
-//         </div>
-//       </div>
-//     </div>
-//   );
-// }
 import React from "react";
 import { generateExportHTML, generateCSS } from "../utils/exportGenerator";
 

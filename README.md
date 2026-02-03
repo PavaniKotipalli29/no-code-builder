@@ -33,7 +33,7 @@ A premium, high-performance website builder designed for creators, startups, and
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/your-username/no-code-builder.git
+   git clone https://github.com/your-username/no-code-builder.git](https://github.com/PavaniKotipalli29/no-code-builder.git
    ```
 
 2. Navigate to the frontend directory:
@@ -52,11 +52,3 @@ A premium, high-performance website builder designed for creators, startups, and
    ```bash
    npm start
    ```
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-Built with ❤️ for the no-code community.
